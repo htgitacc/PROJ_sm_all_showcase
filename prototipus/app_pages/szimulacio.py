@@ -348,7 +348,7 @@ def _merleg_panel(allas: szim.Allas) -> None:
     if m["mert"]["biralatok"]:
         st.altair_chart(grafikonok.parameter_elteres_grafikon(terv, mert), width="stretch")
         st.caption(
-            f"A mért értékekből a következő iteráció kerete **{m['kovetkezo_keret']} elem** volna. "
+            f"A mért értékekből a következő iteráció kerete **{cimkek.szam(m['kovetkezo_keret'])} elem** volna. "
             f"Első körös elfogadási arány: {m['elso_koros_elfogadas']['arany']:.0%}."
         )
     else:

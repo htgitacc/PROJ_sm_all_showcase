@@ -24,8 +24,9 @@ from dataclasses import dataclass, field
 import pandas as pd
 
 from modell import allapot as allapot_modul
-from modell import kapacitas
+from modell import cimkek, kapacitas
 from modell.betoltes import ADATOK_MAPPA, Adatok
+from modell.nyelvtan import nevelo
 from modell.ugynok import SULYOS, SzimulaltUgynok, Ugynok
 
 BACKLOG_FAJL = ADATOK_MAPPA / "szimulacio" / "backlog.csv"
@@ -339,9 +340,9 @@ def _vallalasi_dontes(allas: Allas) -> None:
     javasolt = max(1, int(keret) - 1 - athozott)
     allas.dontes = Dontes(
         kod="vallalas",
-        cim=f"Mennyit vállalsz a(z) {allas.iteracio_id}. iterációra?",
+        cim=f"Mennyit vállalsz {nevelo(allas.iteracio_id)} {allas.iteracio_id}. iterációra?",
         magyarazat=(
-            f"A bírálati keret **{keret} elem** {allas.napok} napra. Forrás: "
+            f"A bírálati keret **{cimkek.szam(keret)} elem** {allas.napok} napra. Forrás: "
             f"_{allas.parameter_forras.lower()}_. "
             + (f"Az előző iterációból **{athozott} elem** csúszott át, ezek is bírálatot "
                "kérnek majd, tehát a keretből előre elmennek. "
@@ -1033,7 +1034,7 @@ def kovetkezo_iteracio(allas: Allas) -> Allas:
         elem.kapu_bukas, elem.biralo = "", ""
         elem.kesz_ekkor = None
         _esemeny(allas, "athozva", elem.elem_id, "Nagy Réka (PO)",
-                 reszlet=f"Áthozva a(z) {elozo}. iterációból")
+                 reszlet=f"Áthozva {nevelo(elozo)} {elozo}. iterációból")
 
     _vallalasi_dontes(allas)
     return allas

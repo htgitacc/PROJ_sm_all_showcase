@@ -79,7 +79,7 @@ eszkalációs létra) ebből vezethető le.
 
 ## Minőségbiztosítás
 
-365 automatizált teszt fedi le a bírálati keret számítását, a beavatkozási jelzések logikáját, az animáció
+376 automatizált teszt fedi le a bírálati keret számítását, a beavatkozási jelzések logikáját, az animáció
 forgatókönyvét, a szimulációs motort, az iterációláncot és a felület szakszavait. A jelzéslogika hibátlan lehet úgy
 is, hogy a színpadon semmi sem látszik, ezért a képernyőképeket böngészőben is megnéztem
 (`prototipus/eszkozok/kepernyokepek.py`, `showcase_kepek.py`).
