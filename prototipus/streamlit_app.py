@@ -14,13 +14,13 @@ import streamlit as st
 from modell import allapot, arculat, betoltes, cimkek, grafikonok, hatter, konyvjelzok
 
 st.set_page_config(
-    page_title="AI-first Scrum — SM-támogató felület",
+    page_title="Agent Scrum — SM-támogató felület",
     page_icon=":material/monitoring:",
     layout="wide",
 )
 
 
-@st.cache_data
+@st.cache_data(show_spinner="Betöltés…")
 def adatok_betoltese():
     return betoltes.betolt()
 
@@ -34,7 +34,7 @@ except Exception as hiba:  # noqa: BLE001 - a betöltési hibát a felhasználó
 ESEMENYEK = ADATOK.esemenyek
 
 
-@st.cache_data
+@st.cache_data(show_spinner="Betöltés…")
 def sor_idosor():
     """A bírálati sor hossza minden eseménynél — egyszer számolódik, több nézet rajzol belőle."""
     return grafikonok.sor_idosor(adatok_betoltese())

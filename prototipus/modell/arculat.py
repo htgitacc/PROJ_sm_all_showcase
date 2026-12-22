@@ -56,6 +56,8 @@ def css() -> str:
   border-radius: .9rem; padding: 1rem 1.4rem 1.1rem; margin-bottom: .4rem; gap: .35rem;
 }}
 [class*="st-key-fejlec-"] [data-testid="stHeading"] {{ margin: 0; }}
+/* A Streamlit -1rem alsó margót ad a címsor dobozának, ettől a cím a sáv aljához tapadna. */
+[class*="st-key-fejlec-"] [data-testid="stHeading"] [data-testid="stMarkdownContainer"] {{ margin-bottom: 0; }}
 [class*="st-key-fejlec-"] h1 {{ color: #fff; padding: 0; margin: 0; font-size: 2.1rem; line-height: 1.2; }}
 [class*="st-key-fejlec-"] h1 span[data-testid="stIconMaterial"] {{ color: #fff; }}
 [class*="st-key-fejlec-"] [data-testid="stCaptionContainer"],
@@ -89,7 +91,7 @@ def nyitosav_html(cim: str, alcim: str, szamok: list[tuple[int, str]]) -> str:
     """A Bevezetés nyitósávja: kérdés, alcím és az adatokból számolt darabszámok."""
     chips = "".join(f'<span class="sm-stat"><b>{n}</b> {html.escape(c)}</span>' for n, c in szamok)
     return (
-        '<div class="sm-hero"><div class="sm-kicker">Agilis · AI-first Scrum</div>'
+        '<div class="sm-hero"><div class="sm-kicker">Agilis · Agent Scrum</div>'
         f"<h1>{html.escape(cim)}</h1><p>{html.escape(alcim)}</p>"
         f'<div class="sm-stats">{chips}</div></div>'
     )

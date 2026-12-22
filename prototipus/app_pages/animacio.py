@@ -14,13 +14,13 @@ import streamlit.components.v1 as components
 from modell import animacio, betoltes, cimkek, jelenet
 
 
-@st.cache_data
+@st.cache_data(show_spinner="Betöltés…")
 def szinpad_html() -> str:
     """A forgatókönyv felépítése drága, a kimenete viszont állandó — egyszer fut le."""
     return jelenet.oldal(betoltes.betolt())
 
 
-@st.cache_data
+@st.cache_data(show_spinner="Betöltés…")
 def lepesek() -> tuple[int, int]:
     """(naplózott, levezetett) lépések száma: a lejátszó számlálója a kettő összegét mutatja."""
     kockak = animacio.forgatokonyv(betoltes.betolt())["kockak"]

@@ -1,4 +1,4 @@
-# Koncepció — AI-first fejlesztőcsapat működési modellje
+# Koncepció — Agent Scrum fejlesztőcsapat működési modellje
 
 Ez a mappa a [kutatas/](../kutatas/) eredményeire épülő működési modellt tartalmazza. A kutatás azt vizsgálta, mit tudunk; ez a koncepció azt mondja meg, mit csinálunk.
 

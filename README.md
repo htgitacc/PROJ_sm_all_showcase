@@ -1,4 +1,4 @@
-# AI-first Scrum — működési modell és SM-támogató prototípus
+# Agent Scrum — működési modell és SM-támogató prototípus
 
 [![Tesztek](https://github.com/htgitacc/PROJ_sm_all_showcase/actions/workflows/tests.yml/badge.svg)](https://github.com/htgitacc/PROJ_sm_all_showcase/actions/workflows/tests.yml)
 ![Python 3.12 | 3.13](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
@@ -7,7 +7,7 @@
 
 Egy általam összeállított **kutatás, működési modell és működő prototípus** arról, hogyan lehet egy olyan
 Scrum-csapatot vezetni, amelyben a fejlesztők mellett **AI-ügynökök** is dolgoznak. A kiindulás egy kitalált, de
-valósághűen kezelt pilot: egy közepes magyar vállalat AI-first Scrum-csapatot próbál ki egy intranet-termék
+valósághűen kezelt pilot: egy közepes magyar vállalat Agent Scrum-csapatot próbál ki egy intranet-termék
 fejlesztésére.
 
 A modell fő állítása, amelyet a kutatás is alátámaszt: **az ügynökök nem a kódírásban, hanem az emberi bírálatban
@@ -79,7 +79,7 @@ eszkalációs létra) ebből vezethető le.
 
 ## Minőségbiztosítás
 
-363 automatizált teszt fedi le a bírálati keret számítását, a beavatkozási jelzések logikáját, az animáció
+365 automatizált teszt fedi le a bírálati keret számítását, a beavatkozási jelzések logikáját, az animáció
 forgatókönyvét, a szimulációs motort, az iterációláncot és a felület szakszavait. A jelzéslogika hibátlan lehet úgy
 is, hogy a színpadon semmi sem látszik, ezért a képernyőképeket böngészőben is megnéztem
 (`prototipus/eszkozok/kepernyokepek.py`, `showcase_kepek.py`).

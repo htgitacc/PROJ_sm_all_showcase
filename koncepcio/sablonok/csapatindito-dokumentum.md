@@ -1,4 +1,4 @@
-# Csapatindító dokumentum — AI-first fejlesztőcsapat pilot
+# Csapatindító dokumentum — Agent Scrum fejlesztőcsapat pilot
 
 > **Használat.** Ez kitöltendő sablon, a szögletes zárójeles helyek a csapat döntéseit várják. Az indoklásokat a [koncepcio/06-kormanyzas.md](../06-kormanyzas.md) tartalmazza. A dokumentumot a pilot indulása előtt véglegesíteni kell, és minden iteráció végén felül kell vizsgálni, hogy még érvényes-e.
 >

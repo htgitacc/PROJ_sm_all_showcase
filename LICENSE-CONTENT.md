@@ -6,7 +6,7 @@ modell, a sablonok, a mellékszál és a képernyőképek) a **Creative Commons 
 
 **Szabadon:** másolhatod, terjesztheted, átdolgozhatod és felhasználhatod — akár üzleti célra is.
 
-**Feltétel:** jelöld meg a forrást (*AI-first Scrum, szerző: Hanák Tibor*), add meg a licenc hivatkozását, és jelezd,
+**Feltétel:** jelöld meg a forrást (*Agent Scrum, szerző: Hanák Tibor*), add meg a licenc hivatkozását, és jelezd,
 ha módosítottál rajta.
 
 - Közérthető összefoglaló: https://creativecommons.org/licenses/by/4.0/deed.hu

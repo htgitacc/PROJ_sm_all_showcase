@@ -63,7 +63,7 @@ k1, k2 = st.columns(2)
 with k1.container(border=True, key="kartya-1"):
     st.markdown("**:material/help: Mi ez?**")
     st.markdown(
-        "Egy AI-first Scrum-csapat működési modellje. Az ügynökök órák alatt kódolnak, a két "
+        "Egy Agent Scrum-csapat működési modellje. Az ügynökök órák alatt kódolnak, a két "
         "szenior bírálata viszont véges: **ez a szűk keresztmetszet**, és minden szabály ebből következik."
     )
 with k2.container(border=True, key="kartya-2"):
@@ -128,7 +128,7 @@ A termék csak ürügy: azért kell, hogy a módszert valami konkrét munkán le
     st.markdown("#### Mit szeretnénk agilisan megvalósítani?")
     st.markdown(
         """
-Egy **AI-first Scrum-csapat** működési modelljét: olyan csapatét, amelyben az ügynökök órák
+Egy **Agent Scrum-csapat** működési modelljét: olyan csapatét, amelyben az ügynökök órák
 alatt elkészülnek a munkával, az emberek viszont nem. A hagyományos Scrum két pontja nem
 marad így:
 
@@ -211,7 +211,7 @@ with miert:
         """
 Egy közepes méretű magyar vállalat pilot projektet indít: a cég belső weboldalát, az
 intranetet kell megújítani, de úgy, mintha külső ügyfélnek készülne. A különlegesség, hogy a
-csapat **AI-first**: két szenior fejlesztő dolgozik együtt AI-ügynökökkel, amelyeket ők maguk
+csapat **Agent Scrum** szerint dolgozik: két szenior fejlesztő működik együtt AI-ügynökökkel, amelyeket ők maguk
 írnak meg és hangolnak, és amelyek úgy viselkednek, mint egy junior-medior fejlesztő.
 
 A cégvezetés azt szeretné, hogy a csapat gyorsan és hatékonyan dolgozzon, megelőzve a

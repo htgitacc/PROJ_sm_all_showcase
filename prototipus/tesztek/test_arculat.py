@@ -82,6 +82,24 @@ def test_a_css_minden_csoport_fejlecet_szinezi():
     assert "opacity: 1" in css  # a Streamlit 0,6-ra halványítja az idézetet
 
 
+def test_a_fejlec_cime_nem_tapad_a_sav_aljahoz():
+    szabaly = '[class*="st-key-fejlec-"] [data-testid="stHeading"] [data-testid="stMarkdownContainer"] { margin-bottom: 0; }'
+    assert szabaly in arculat.css()
+
+
+def test_a_gyorsitotar_nem_irja_ki_a_fuggvenynevet():
+    """`show_spinner` nélkül a Streamlit „Running függvénynév()” feliratot mutat a látogatónak."""
+    fajlok = [BELEPES, *(GYOKER / "app_pages").glob("*.py")]
+    diszitok = [
+        (Path(f).name, sor.strip())
+        for f in fajlok
+        for sor in Path(f).read_text(encoding="utf-8").splitlines()
+        if sor.startswith("@st.cache_")
+    ]
+    assert diszitok
+    assert not [d for d in diszitok if "show_spinner=" not in d[1]]
+
+
 def test_a_nyitosav_escapeli_a_szoveget():
     sav = arculat.nyitosav_html("<b>Cím</b>", "a & b", [(3, "<x>")])
     assert "&lt;b&gt;Cím&lt;/b&gt;" in sav and "a &amp; b" in sav and "&lt;x&gt;" in sav
